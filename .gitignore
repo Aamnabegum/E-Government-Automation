@@ -1,0 +1,16 @@
+egov_env/
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.vscode/
+.ipynb_checkpoints/
+Peoples_Opinion/*
+!Peoples_Opinion/.gitkeep
+sentimentImages/*
+!sentimentImages/.gitkeep
+expression_images_to_upload/*
+!expression_images_to_upload/.gitkeep
+.DS_Store
+Thumbs.db
